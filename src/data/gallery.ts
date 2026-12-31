@@ -2925,6 +2925,108 @@ export const images: ImageCardProps[] = [
     unedited_src: "gallery/DSCN3432_orig.jpg",
     tags: [Tag.blackwater_wv, Tag.landscape, Tag.misc]
   },
+  {
+    "src": "Images/Exports/DSCN3435_edited.jpg",
+    "alt": "Geese",
+    "unedited_src": "Images/Exports/DSCN3435_orig.jpg",
+    "tags": [Tag.birds, Tag.animals]
+  },
+  {
+    "src": "Images/Exports/DSCN3445_edited.jpg",
+    "alt": "Sunset, C&O Canal",
+    "unedited_src": "Images/Exports/DSCN3445_orig.jpg",
+    "tags": [Tag.sunset, Tag.landscape]
+  },
+  {
+    "src": "Images/Exports/DSCN3475_edited.jpg",
+    "alt": "Moon",
+    "unedited_src": "Images/Exports/DSCN3475_orig.jpg",
+    "tags": [Tag.sky, Tag.misc]
+  },
+  {
+    "src": "Images/Exports/DSCN3487_edited.jpg",
+    "alt": "Geese at Lake Needwood",
+    "unedited_src": "Images/Exports/DSCN3487_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.nature]
+  },
+  {
+    "src": "Images/Exports/DSCN3496_edited.jpg",
+    "alt": "Sunrise at Lake Needwood",
+    "unedited_src": "Images/Exports/DSCN3496_orig.jpg",
+    "tags": [Tag.landscape, Tag.sky, Tag.sunset]
+  },
+  {
+    "src": "Images/Exports/DSCN3508_edited.jpg",
+    "alt": "Geese squad at Lake Needwood",
+    "unedited_src": "Images/Exports/DSCN3508_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.nature]
+  },
+  {
+    "src": "Images/Exports/DSCN3511_edited.jpg",
+    "alt": "Single goose at Lake Needwood",
+    "unedited_src": "Images/Exports/DSCN3511_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.nature]
+  },
+  {
+    "src": "Images/Exports/DSCN3520_edited.jpg",
+    "alt": "Goose and sunrise",
+    "unedited_src": "Images/Exports/DSCN3520_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.sunset, Tag.sky]
+  },
+  {
+    "src": "Images/Exports/DSCN3527_edited.jpg",
+    "alt": "Two geese and sunrise",
+    "unedited_src": "Images/Exports/DSCN3527_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.sunset, Tag.sky]
+  },
+  {
+    "src": "Images/Exports/DSCN3532_edited.jpg",
+    "alt": "Sunrise at Lake Needwood",
+    "unedited_src": "Images/Exports/DSCN3532_orig.jpg",
+    "tags": [Tag.landscape, Tag.sky, Tag.sunset]
+  },
+  {
+    "src": "Images/Exports/DSCN3543_edited.jpg",
+    "alt": "Geese flying during sunrise",
+    "unedited_src": "Images/Exports/DSCN3543_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.sunset, Tag.sky]
+  },
+  {
+    "src": "Images/Exports/DSCN3616_edited.jpg",
+    "alt": "Geese and sunrise",
+    "unedited_src": "Images/Exports/DSCN3616_orig.jpg",
+    "tags": [Tag.birds, Tag.animals, Tag.sunset, Tag.sky]
+  },
+  {
+    "src": "Images/Exports/DSCN3677_edited.jpg",
+    "alt": "Brookside Gardens, Red Maple Tree (?)",
+    "unedited_src": "Images/Exports/DSCN3677_orig.jpg",
+    "tags": [Tag.nature, Tag.landscape]
+  },
+  {
+    "src": "Images/Exports/DSCN3680_edited.jpg",
+    "alt": "Brookside Gardens, Red Maple Tree v2 (?)",
+    "unedited_src": "Images/Exports/DSCN3680_orig.jpg",
+    "tags": [Tag.nature, Tag.landscape]
+  },
+  {
+    "src": "Images/Exports/DSCN3681_edited.jpg",
+    "alt": "Pretty flower, Brookside Gardens",
+    "unedited_src": "Images/Exports/DSCN3681_orig.jpg",
+    "tags": [Tag.flowers, Tag.nature]
+  },
+  {
+    "src": "Images/Exports/DSCN3686_edited.jpg",
+    "alt": "Northern Flicker",
+    "unedited_src": "Images/Exports/DSCN3686_orig.jpg",
+    "tags": [Tag.birds, Tag.animals]
+  },
+  {
+    "src": "Images/Exports/DSCN3689_edited.jpg",
+    "alt": "Balloon in tree",
+    "unedited_src": "Images/Exports/DSCN3689_orig.jpg",
+    "tags": [Tag.misc]
+  }
 ];
 
 export const imagesReversed: ImageCardProps[] = [...images].reverse()
